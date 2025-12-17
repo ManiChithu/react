@@ -1,0 +1,49 @@
+body{
+    background-color: lightblue;
+}
+table{
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+table td{
+    border: 2px solid black;
+    padding:25px 50px;
+    gap:10px;
+    border-color: blue;
+}
+table td:first-child
+{
+    font-weight: bold;
+}
+form{
+    width: 400px
+}
+.select-div{
+    display: flex;
+    gap: 20px;
+   height: 50px;
+}
+.C{
+    display: flex;
+    gap: 200px;
+    margin-top: 50px;
+
+}
+text{
+    width: 200px;
+    height: 100px;
+}
+.B{
+    border: 3px solid darkblue;
+    height: 600px;
+    border-radius: 15px;
+    background-color: lightpink;
+}
+input{
+    height: 50px;
+    gap: 20px;
+    
+}
+.a{
+    height: 50px;
+}

@@ -1,0 +1,32 @@
+.add{
+    background-color: aqua;
+    width: 100px;
+    height: 40px;
+    border-radius: 8px;
+}
+input{
+    width: 200px;
+    height: 40px;
+    gap: 5px;
+}
+.edt-btn{
+    background-color: red;
+    width: 100px;
+    height: 40px;
+    border-radius: 8px;
+    text-align: center;
+}
+.dlt-btn{
+    width: 100px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: blueviolet;
+}
+table,tr,td{
+    border: 2px solid darkblue;
+    border-collapse: collapse;
+    padding: 20px;
+}
+tr{
+    padding: 15px;
+}

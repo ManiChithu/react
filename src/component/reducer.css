@@ -1,0 +1,30 @@
+body{
+    background-color: lightblue;
+}
+h1{
+    color: white;
+}
+label{
+    color: white;
+    margin-right:450px;
+}
+input{
+    width: 600px;
+    height: 40px;
+    border-radius: 10px;
+}
+h2{
+    color: white;
+    margin-left: 600px;
+}
+.one{
+    text-align: center;
+}
+.three{
+    height: 200px;
+    width: 600px;
+    background-color: aliceblue;
+    margin: auto;
+    border-radius: 10px;
+    
+}

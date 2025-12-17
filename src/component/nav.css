@@ -1,0 +1,261 @@
+.C{
+    display: flex;
+    background-color: lightblue;
+    color: blue;
+    position: fixed;
+    margin-top: -100px;
+    width: 100%;
+
+}
+.A{
+    display: flex;
+    margin-left: 650px;
+    gap: 20px;
+    margin-top: 30px;
+    font-weight: bold;
+    color: blue;
+    font-size: large;
+    text-decoration: none;
+}
+ul{
+    display: flex;
+    gap: 10px;
+    list-style-type: none;
+    padding: 3px;
+}
+.B{
+    display: flex;
+}
+
+.D{
+     text-align: center;
+    background-color: black;
+    color:red;
+ } 
+ .E{margin-top: 100px;
+    text-align: center;
+    display: flex;
+
+    margin-left: 480px;
+ }  
+ .I{
+    margin-top: 25px;
+    display: flex;
+}
+.F{
+     height: 400px;
+     width: 400px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: aqua;
+    gap: 30px;
+    margin-left: 50px;
+}
+.imgs{
+    border-radius: 50px;
+    margin-top: 5px;
+}
+.F img{
+    height: 200px;
+    width: 200px;
+    margin-left: 70px;
+    border-radius: 20px;
+}
+.F h1{
+ text-align: center;
+}
+.F h3{
+    text-align: center;
+}
+.J{text-align: center;
+    background-color: black;
+    color: white;
+}
+.K{text-align: center;
+    background-color: black;
+    color: white;
+}
+.L{
+    margin-left: 10px;
+}
+.L h2{
+    color: blue;
+}
+.M{
+    text-align: center;
+}
+.L{
+    margin-top: 100px;
+}
+.R{
+    margin-top: 100px;
+}
+.O{
+    margin-top: 100px;
+    background-color: aquamarine;
+}
+.z{text-align: center;
+    width: 400px;
+    height: 450px;
+    background-color: lightgray;
+    color: blue;
+    margin-left: 400px;
+}
+.Q{
+    display: flex;
+}
+.img{
+    margin-left: 700px;
+    height: 350px;
+    width: 350px;
+}
+.whole{
+    margin-top: 100px;
+}
+.R{
+    margin-left: 400px;
+    justify-content: center;
+    padding: 20px;
+    width: 300px;
+    height: 300px;
+    background-color: bisque;
+    color: blueviolet;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 10px violet;
+    margin-top: 100px;
+
+}
+.R h1{
+    margin-left: 50px;
+}
+.R input{
+    gap: 5px;
+    width: 200px;
+    height: 40px;
+    border: 2px solid violet;
+    border-radius: 5px;
+    margin-left: 50px;
+}.R button{
+   width: 200px;
+    height: 40px;
+    border: 2px solid violet;
+    border-radius: 5px;
+    margin-left: 50px;
+    background-color: violet;
+    color: bisque;
+}
+.z{
+    border: 3px solid darkgray;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px 20px darkgray;
+}
+.z input{ width: 250px;
+    height: 40px;
+    border: 2px solid violet;
+    border-radius: 5px;   
+}
+.z textarea{ width: 250px;
+    height: 80px;
+    border: 2px solid violet;
+    border-radius: 5px;
+
+}
+.z button{
+    width: 250px;
+    height: 40px;
+    border: 2px solid violet;
+    border-radius: 8px;
+}
+
+
+
+.T{
+    display: flex;
+margin-top: 50px;
+flex-wrap: wrap;
+gap: 50px;
+margin-left: 80px;}
+.S h1{
+    text-align: center;
+    color: red;;
+}
+.five{
+        display: flex;
+        gap: 50px;
+margin-left: 0px;
+
+    }
+.U{text-align: center;
+    height: 300px;
+    width: 300px;
+    background-color: bisque;
+    border: 2px solid darkgrey;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 10px yellowgreen;
+    text-align: center;
+    padding: 5px;
+}
+.U:hover{
+    background-color: darkorange;
+}
+.V{
+height: 300px;
+    width: 300px;
+    background-color: bisque;
+    border: 2px solid darkgrey;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 10px yellowgreen;
+    text-align: center;
+    padding: 5px;
+}
+.V:hover{
+    background-color: black;
+color: white;}
+.one{
+    height: 300px;
+    width: 300px;
+    background-color: bisque;
+    padding: 5px;
+    border: 2px solid darkgrey;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 10px yellowgreen;
+    text-align: center;
+}
+.one:hover{
+    background-color: green;}
+.two{
+    height: 300px;
+    width: 300px;
+    background-color: bisque;
+    border: 2px solid darkgrey;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 10px yellowgreen;
+    text-align: center;
+    padding: 5px;
+}
+.two:hover{
+    background-color: yellow;}
+.three{
+    height: 300px;
+    width: 300px;
+    background-color: bisque;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 10px yellowgreen;
+    border: 2px solid darkgrey;
+    text-align: center;
+    padding: 5px;
+}
+.three:hover{
+    background-color: brown;}
+.four{
+    height: 300px;
+    width: 300px;
+    background-color: bisque;
+    border: 2px solid darkgrey;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 10px yellowgreen;
+    text-align: center;
+    padding: 5px;
+}
+.four:hover{
+    background-color:blueviolet;}

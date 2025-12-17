@@ -1,0 +1,100 @@
+*
+{
+    box-sizing: border-box;
+    background-image: linear-gradient(lightskyblue,aqua,pink);
+}
+body{
+    background-color: blueviolet;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#root{
+     display: inline-block;
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    gap:35px;
+    flex-wrap: wrap;
+    margin: 0;
+}
+.card-container{
+    background-color: darkblue;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+    width: 350px;
+    height: 570px;
+    position:relative;
+    box-shadow: 10px 10px 20px black;}
+
+h6{
+    margin: 5px 0;
+    text-transform: uppercase;
+}
+p{
+    font-size: 20px;
+    line-height: 20px;
+    text-align: center;
+}
+span{
+    color: deeppink;
+    background-color: lightpink;
+    padding: 3px 4px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+
+img{
+    border: 3px solid white;
+    border-radius: 80%;
+    width: 200px;
+    height: 200px;
+    padding: 3px;
+    top: -10px;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    top: -10px;
+}
+.a{
+    background-color: blue;
+    border: 1px solid blue;
+    color: white;
+    border-radius: 3px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+    padding: 10px 25px; 
+}
+.b{
+    background-color: transparent;
+    color: white;
+}
+.skill{
+    background-color: lightskyblue;
+    text-align: left;
+    padding:8px;
+    margin-top: 15px;
+    width: 250px;
+    height: 95px;
+    top:10px;
+}
+.skill ul
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    top: 30px;
+}
+ .skill ul li{
+        border: 1px solid white;
+        display: inline-block;
+        border-radius: 2px;
+        padding: 5px;
+        font-size: 10px;
+        gap: 15px;
+    }

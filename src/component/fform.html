@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset{
+            width: 400px;
+            margin-left: 400px;
+            background-color: lightgrey;
+        }
+        legend{
+            text-align: center;
+            color: darkorange;
+        }
+        input{
+            background-color: lemonchiffon;
+        }
+    </style>
+</head>
+<body>
+    <fieldset>
+        <legend>Bio-Data</legend>
+    <form oninput="result.value=parseInt(a.value)+parseInt(b.value)">
+        <label>Name :</label>
+        <input type="text" value="abi"><br><br>
+
+        <label>Age :</label>
+        <input type="number"><br><br>
+
+        <label>Phone :</label>
+        <input type="tel" placeholder="enter a phone number"><br><br>
+
+        <label>DOB :</label>
+        <input type="date"><br><br>
+
+        <label>Password :</label>
+        <input type="password"><br><br>
+
+        <label>Gender :</label>
+        <label>Male</label><input type="radio" name="gender">
+        <label>Female</label><input type="radio" name="gender"><br><br>
+
+        <label>Languages:</label>
+        <input type="checkbox"><label>Tamil</label>
+        <input type="checkbox"><label>English</label>
+        <input type="checkbox"><label>Hindi</label><br><br>
+
+        <label>Country:</label>
+        <select>
+            <option>India</option>
+            <option>UK</option>
+            <option>USA</option>
+        </select><br><br>
+
+        <label>State:</label>
+        <input type="text" list="demo">
+        <datalist id="demo">
+            <option>Tamilnadu</option>
+            <option>Kerala</option>
+            <option>Karnadaka</option>
+        </datalist><br><br>
+
+        <label>Degree:</label>
+        <select>
+        <optgroup label="Arts and Science">
+            <option>BA</option>
+            <option>BBA</option>
+        </optgroup>
+        <optgroup label="Engineering">
+            <option>BE</option>
+            <option>B.Tech</option>
+        </optgroup>
+        </select><br><br>
+
+        <input type="number" value="10" id="a">
+        <input type="range" value="10" id="b">
+        <output for="a b" name="result">20</output><br><br>
+
+        <label>Resume:</label>
+        <input type="file"><br><br>
+
+        <label>Photo:</label>
+        <input type="image" src="download (2).jpeg" width="100px" height="100px"><br><br>
+
+        <textarea cols="10" rows="5" placeholder="Comments.."></textarea><br><br>
+
+        <input type="reset"><button>Submit</button>
+
+    </form>
+    </fieldset>
+</body>
+</html>

@@ -1,0 +1,39 @@
+body{
+    background-image: linear-gradient(lightblue,blue 100%);
+}
+.a{
+    width: 350px;
+    height: 480px;
+    background-color: white;
+    border-radius: 20px;
+    margin: auto;
+    text-align: center;
+    margin-top: 100px;
+}
+img{
+    position:relative;
+    margin-top: -80px;
+    border-radius: 20px;
+}
+#s{
+    display: flex;
+    gap:30px;
+    text-align: center;
+    justify-content: center;
+
+}
+button{
+    padding: 15px 25px;
+    margin-right: 20px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 50px;
+}
+.one{
+    background-color: deeppink;
+    color: white;
+}
+.two{
+    background-color: gray;
+    color: white;
+}
